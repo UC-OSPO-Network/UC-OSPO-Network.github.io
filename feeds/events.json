@@ -1,18 +1,5 @@
 [
   {
-    "id": "ucsb:5d6kjoclsuf17a2eesmp024gg8@google.com-2026-12-01T21:00:00.000Z",
-    "title": "ORB Community Call",
-    "start": "2026-12-01T21:00:00.000Z",
-    "end": "2026-12-01T22:00:00.000Z",
-    "allDay": false,
-    "url": "https://ucsb.zoom.us/j/83628810634",
-    "source": "ucsb",
-    "sourceLabel": "UC Santa Barbara",
-    "location": null,
-    "description": "https://ucsb.zoom.us/j/83628810634",
-    "descriptionHtml": "<a href=\"https://ucsb.zoom.us/j/83628810634\">https://ucsb.zoom.us/j/83628810634</a>"
-  },
-  {
     "id": "network:30g9s6703bhvace5266q24ejiq_R20261105T180000@google.com-2026-12-03T18:00:00.000Z",
     "title": "All-Campus Virtual OSPO Meetup",
     "start": "2026-12-03T18:00:00.000Z",
