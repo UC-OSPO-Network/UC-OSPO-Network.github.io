@@ -68,6 +68,9 @@
     <loc>http://localhost:3000/about/governance/model</loc>
   </url>
   <url>
+    <loc>http://localhost:3000/about/governance/alignment-summaries</loc>
+  </url>
+  <url>
     <loc>http://localhost:3000/about/governance/stewardship-summaries</loc>
   </url>
   <url>
