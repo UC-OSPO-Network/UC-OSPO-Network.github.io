@@ -65,19 +65,6 @@
     "descriptionHtml": "<span><br><br><span><span><span><span>We'd love to see you at our coworking sessions! These are casual, drop-in-if-feel-like it sessions where you can:</span></span> <br><br>- Ask<span> questions relating to OSS, your campus OSPO, or the OSPO network</span><br>- Get help finding a project to work on, or getting more contributors for your own project<br>- Or just have a dedicated time to work on your projects or to tackle those important-but-often-postponed admin tasks</span><br><br><a href=\"https://ucdavis.zoom.us/j/95278484683?pwd=9iHxiRLcMkdGXHoavyqiRj7JaM1fxK.1\" target=\"_blank\">https://ucdavis.zoom.us/j/95278484683?pwd=9iHxiRLcMkdGXHoavyqiRj7JaM1fxK.1</a><br><br>Meeting ID: 952 7848 4683<br>Passcode: 572078</span></span>"
   },
   {
-    "id": "network:30g9s6703bhvace5266q24ejiq_R20261203T180000@google.com-2027-01-07T18:00:00.000Z",
-    "title": "All-Campus Virtual OSPO Meetup",
-    "start": "2027-01-07T18:00:00.000Z",
-    "end": "2027-01-07T19:00:00.000Z",
-    "allDay": false,
-    "url": "https://ucdavis.zoom.us/j/98527182449?pwd=PMdoVaOTSYuAHqPVWQbYPGHOmGrb5o.1",
-    "source": "network",
-    "sourceLabel": "UC OSPO Network",
-    "location": null,
-    "description": "A monthly gathering for the UC open source community. Each meetup is co-hosted by a different campus in the network—the hosting campus sets the agenda for the first half (demos, workshops, guest speakers, whatever they want to share), and the second half is an open community call for network updates, project sharing, and Q&A.\nStudents, staff, faculty, researchers, and folks outside UC all welcome!\nRegister here: https://ucdavis.zoom.us/j/98527182449?pwd=PMdoVaOTSYuAHqPVWQbYPGHOmGrb5o.1",
-    "descriptionHtml": "<p>A monthly gathering for the UC open source community. Each meetup is co-hosted by a different campus in the network—the hosting campus sets the agenda for the first half (demos, workshops, guest speakers, whatever they want to share), and the second half is an open community call for network updates, project sharing, and Q&amp;A.</p><p><span>Students, staff, faculty, researchers, and folks outside UC all welcome!</span></p>Register here: <a href=\"https://ucdavis.zoom.us/j/98527182449?pwd=PMdoVaOTSYuAHqPVWQbYPGHOmGrb5o.1\" target=\"_blank\">https://ucdavis.zoom.us/j/98527182449?pwd=PMdoVaOTSYuAHqPVWQbYPGHOmGrb5o.1</a>"
-  },
-  {
     "id": "berkeley:20270107T180000Z-323874@events.berkeley.edu",
     "title": "OSPO All-Campus Virtual Meetup: January",
     "start": "2027-01-07T18:00:00.000Z",
