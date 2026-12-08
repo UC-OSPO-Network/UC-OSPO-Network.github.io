@@ -113,6 +113,9 @@
     <loc>http://localhost:3000/posts</loc>
   </url>
   <url>
+    <loc>http://localhost:3000/posts/davis-reboot-the-earth-2026</loc>
+  </url>
+  <url>
     <loc>http://localhost:3000/posts/ospo-meetup-2026-07-02</loc>
   </url>
   <url>
