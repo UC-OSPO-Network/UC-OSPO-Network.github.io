@@ -6,7 +6,7 @@ X-WR-CALNAME:UC OSPO—UC Berkeley (BIDS)
 BEGIN:VEVENT
 UID:berkeley:20261209T213000Z-332378@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261208T014818Z
+DTSTAMP:20261208T192231Z
 DTSTART:20261209T213000Z
 DTEND:20261209T230000Z
 SUMMARY:CDSS Data Discovery Fall Symposium
@@ -23,27 +23,9 @@ URL;VALUE=URI:https://events.berkeley.edu/live/events/332377-cdss-data-dis
  covery-fall-symposium
 END:VEVENT
 BEGIN:VEVENT
-UID:berkeley:20270107T180000Z-323874@events.berkeley.edu
-SEQUENCE:0
-DTSTAMP:20261208T014818Z
-DTSTART:20270107T180000Z
-DTEND:20270107T190000Z
-SUMMARY:OSPO All-Campus Virtual Meetup: January
-LOCATION:Zoom
-DESCRIPTION:Join us in shaping the future of open source at UC Berkeley\, 
- building on its rich legacy of leadership in open source software developm
- ent! At our monthly live online discussion and knowledge exchanges\, we ca
- n harness the collective intelligence and creativity of our community to m
- eaningfully transform how research is conducted\, produced\, and dissemina
- ted. Visit (https://bids.berkeley.edu/programs-initiatives/open-source-pro
- gram-office-ospo)the OSPO page (https://bids.berkeley.edu/programs-initiat
- ives/open-source-program-office-ospo) for more OSPO info and events.
-URL;VALUE=URI:https://ucospo.net/events/
-END:VEVENT
-BEGIN:VEVENT
 UID:berkeley:20270204T180000Z-323875@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261208T014818Z
+DTSTAMP:20261208T192231Z
 DTSTART:20270204T180000Z
 DTEND:20270204T190000Z
 SUMMARY:OSPO All-Campus Virtual Meetup: February
@@ -61,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:berkeley:20270218T230000Z-339357@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261208T014818Z
+DTSTAMP:20261208T192231Z
 DTSTART:20270218T230000Z
 DTEND:20270219T010000Z
 SUMMARY:OSPO Monthly Meetup: February
@@ -86,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:berkeley:20270304T180000Z-323876@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261208T014818Z
+DTSTAMP:20261208T192231Z
 DTSTART:20270304T180000Z
 DTEND:20270304T190000Z
 SUMMARY:OSPO All-Campus Virtual Meetup: March
@@ -104,7 +86,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:berkeley:20270401T170000Z-323877@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261208T014818Z
+DTSTAMP:20261208T192231Z
 DTSTART:20270401T170000Z
 DTEND:20270401T180000Z
 SUMMARY:OSPO All-Campus Virtual Meetup: April
