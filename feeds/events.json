@@ -1,18 +1,5 @@
 [
   {
-    "id": "berkeley:20261209T213000Z-332378@events.berkeley.edu",
-    "title": "CDSS Data Discovery Fall Symposium",
-    "start": "2026-12-09T21:30:00.000Z",
-    "end": "2026-12-09T23:00:00.000Z",
-    "allDay": false,
-    "url": "https://events.berkeley.edu/live/events/332377-cdss-data-discovery-fall-symposium",
-    "source": "berkeley",
-    "sourceLabel": "UC Berkeley (BIDS)",
-    "location": "The Gateway",
-    "description": "The Data Discovery Symposium features poster presentations from student researchers. Working with mentors across campus and industry, Data Discovery participants use their data skills to design analyses, build tools, and present solutions to real world challenges. All are welcome to join us for presentations, networking, and awards as we celebrate the students' work and contributions to the data research community. Time: 1:30 - 3:00 pm Awards will begin at 2:15 pm PST. Explore the CDSS Data Discovery Program: https://cdss.berkeley.edu/discovery",
-    "descriptionHtml": "The Data Discovery Symposium features poster presentations from student researchers. Working with mentors across campus and industry, Data Discovery participants use their data skills to design analyses, build tools, and present solutions to real world challenges. All are welcome to join us for presentations, networking, and awards as we celebrate the students' work and contributions to the data research community.  Time: 1:30 - 3:00 pm  Awards will begin at 2:15 pm PST.    Explore the CDSS Data Discovery Program: https://cdss.berkeley.edu/discovery"
-  },
-  {
     "id": "ucsb:57u6n8pkf0qkk10ga7k7955d6a@google.com-2026-12-10T22:30:00.000Z",
     "title": "Open Source Lounge",
     "start": "2026-12-11T06:30:00.000Z",

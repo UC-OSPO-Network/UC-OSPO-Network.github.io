@@ -4,28 +4,9 @@ PRODID:-//UC OSPO Network//events//EN
 NAME:UC OSPO—UC Berkeley (BIDS)
 X-WR-CALNAME:UC OSPO—UC Berkeley (BIDS)
 BEGIN:VEVENT
-UID:berkeley:20261209T213000Z-332378@events.berkeley.edu
-SEQUENCE:0
-DTSTAMP:20261209T203709Z
-DTSTART:20261209T213000Z
-DTEND:20261209T230000Z
-SUMMARY:CDSS Data Discovery Fall Symposium
-LOCATION:The Gateway
-DESCRIPTION:The Data Discovery Symposium features poster presentations fro
- m student researchers. Working with mentors across campus and industry\, D
- ata Discovery participants use their data skills to design analyses\, buil
- d tools\, and present solutions to real world challenges. All are welcome 
- to join us for presentations\, networking\, and awards as we celebrate the
-  students' work and contributions to the data research community. Time: 1:
- 30 - 3:00 pm Awards will begin at 2:15 pm PST. Explore the CDSS Data Disco
- very Program: https://cdss.berkeley.edu/discovery
-URL;VALUE=URI:https://events.berkeley.edu/live/events/332377-cdss-data-dis
- covery-fall-symposium
-END:VEVENT
-BEGIN:VEVENT
 UID:berkeley:20270204T180000Z-323875@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261209T203709Z
+DTSTAMP:20261210T010142Z
 DTSTART:20270204T180000Z
 DTEND:20270204T190000Z
 SUMMARY:OSPO All-Campus Virtual Meetup: February
@@ -43,7 +24,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:berkeley:20270218T230000Z-339357@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261209T203709Z
+DTSTAMP:20261210T010142Z
 DTSTART:20270218T230000Z
 DTEND:20270219T010000Z
 SUMMARY:OSPO Monthly Meetup: February
@@ -68,7 +49,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:berkeley:20270304T180000Z-323876@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261209T203709Z
+DTSTAMP:20261210T010142Z
 DTSTART:20270304T180000Z
 DTEND:20270304T190000Z
 SUMMARY:OSPO All-Campus Virtual Meetup: March
@@ -86,7 +67,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:berkeley:20270401T170000Z-323877@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261209T203709Z
+DTSTAMP:20261210T010142Z
 DTSTART:20270401T170000Z
 DTEND:20270401T180000Z
 SUMMARY:OSPO All-Campus Virtual Meetup: April
