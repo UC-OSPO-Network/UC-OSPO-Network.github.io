@@ -4,9 +4,36 @@ PRODID:-//UC OSPO Network//events//EN
 NAME:UC OSPO—UC Berkeley (BIDS)
 X-WR-CALNAME:UC OSPO—UC Berkeley (BIDS)
 BEGIN:VEVENT
+UID:berkeley:20270129T201500Z-340764@events.berkeley.edu
+SEQUENCE:0
+DTSTAMP:20261211T010208Z
+DTSTART:20270129T201500Z
+DTEND:20270129T213000Z
+SUMMARY:Cultural Analytics Series: Talk with Tanya Clement
+LOCATION:210 South Hall and online
+DESCRIPTION:Tanya Clement is the director of the Humanities Institute and 
+ the Robert Adger Law and Thos. H. Law Centennial Endowed Professor in Huma
+ nities in the Department of English at the University of Texas at Austin.
+URL;VALUE=URI:https://www.ischool.berkeley.edu/events/cultural-analytics/2
+ 027/cultural-analytics-series-tanya-clement
+END:VEVENT
+BEGIN:VEVENT
+UID:berkeley:20270129T223000Z-340765@events.berkeley.edu
+SEQUENCE:0
+DTSTAMP:20261211T010208Z
+DTSTART:20270129T223000Z
+DTEND:20270130T003000Z
+SUMMARY:Discussion with Tanya Clement
+LOCATION:AI Futures Lab\, Downtown Berkeley
+DESCRIPTION:An in-person\, collaborative deep dive with Cultural Analytics
+  speaker Tanya Clement.
+URL;VALUE=URI:https://www.ischool.berkeley.edu/events/cultural-analytics/2
+ 027/discussion-tanya-clement
+END:VEVENT
+BEGIN:VEVENT
 UID:berkeley:20270204T180000Z-323875@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261210T024432Z
+DTSTAMP:20261211T010208Z
 DTSTART:20270204T180000Z
 DTEND:20270204T190000Z
 SUMMARY:OSPO All-Campus Virtual Meetup: February
@@ -22,9 +49,37 @@ DESCRIPTION:Join us in shaping the future of open source at UC Berkeley\,
 URL;VALUE=URI:https://ucospo.net/events/
 END:VEVENT
 BEGIN:VEVENT
+UID:berkeley:20270212T201500Z-340768@events.berkeley.edu
+SEQUENCE:0
+DTSTAMP:20261211T010208Z
+DTSTART:20270212T201500Z
+DTEND:20270212T213000Z
+SUMMARY:Cultural Analytics Series: Talk with Juniper Lovato & Laurent Héb
+ ert-Dufresne
+LOCATION:210 South Hall and online
+DESCRIPTION:Juniper Lovato is an assistant professor in the Department of 
+ Computer Science at the University of Vermont\, and Laurent Hébert-Dufres
+ ne is a professor of computer science at the University of Vermont.
+URL;VALUE=URI:https://www.ischool.berkeley.edu/events/cultural-analytics/2
+ 027/cultural-analytics-series-juniper-lovato-laurent-hebert-dufresne
+END:VEVENT
+BEGIN:VEVENT
+UID:berkeley:20270212T223000Z-340769@events.berkeley.edu
+SEQUENCE:0
+DTSTAMP:20261211T010208Z
+DTSTART:20270212T223000Z
+DTEND:20270213T003000Z
+SUMMARY:Discussion with Juniper Lovato & Laurent Hébert-Dufresne
+LOCATION:AI Futures Lab\, Downtown Berkeley
+DESCRIPTION:An in-person\, collaborative deep dive with Cultural Analytics
+  speaker Juniper Lovato & Laurent Hébert-Dufresne.
+URL;VALUE=URI:https://www.ischool.berkeley.edu/events/cultural-analytics/2
+ 027/discussion-juniper-lovato-laurent-hebert-dufresne
+END:VEVENT
+BEGIN:VEVENT
 UID:berkeley:20270218T230000Z-339357@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261210T024432Z
+DTSTAMP:20261211T010208Z
 DTSTART:20270218T230000Z
 DTEND:20270219T010000Z
 SUMMARY:OSPO Monthly Meetup: February
@@ -49,7 +104,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:berkeley:20270304T180000Z-323876@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261210T024432Z
+DTSTAMP:20261211T010208Z
 DTSTART:20270304T180000Z
 DTEND:20270304T190000Z
 SUMMARY:OSPO All-Campus Virtual Meetup: March
@@ -65,9 +120,35 @@ DESCRIPTION:Join us in shaping the future of open source at UC Berkeley\,
 URL;VALUE=URI:https://ucospo.net/events/
 END:VEVENT
 BEGIN:VEVENT
+UID:berkeley:20270312T201500Z-340766@events.berkeley.edu
+SEQUENCE:0
+DTSTAMP:20261211T010208Z
+DTSTART:20270312T201500Z
+DTEND:20270312T213000Z
+SUMMARY:Cultural Analytics Series: Talk with Evelyn Kreutzer
+LOCATION:210 South Hall and online
+DESCRIPTION:Evelyn Kreutzer is a media scholar\, filmmaker/video essayist\
+ , and curator.
+URL;VALUE=URI:https://www.ischool.berkeley.edu/events/cultural-analytics/2
+ 027/cultural-analytics-series-evelyn-kreutzer
+END:VEVENT
+BEGIN:VEVENT
+UID:berkeley:20270312T223000Z-340767@events.berkeley.edu
+SEQUENCE:0
+DTSTAMP:20261211T010208Z
+DTSTART:20270312T223000Z
+DTEND:20270313T003000Z
+SUMMARY:Discussion with Evelyn Kreutzer
+LOCATION:AI Futures Lab\, Downtown Berkeley
+DESCRIPTION:An in-person\, collaborative deep dive with Cultural Analytics
+  speaker Evelyn Kreutzer.
+URL;VALUE=URI:https://www.ischool.berkeley.edu/events/cultural-analytics/2
+ 027/discussion-evelyn-kreutzer
+END:VEVENT
+BEGIN:VEVENT
 UID:berkeley:20270401T170000Z-323877@events.berkeley.edu
 SEQUENCE:0
-DTSTAMP:20261210T024432Z
+DTSTAMP:20261211T010208Z
 DTSTART:20270401T170000Z
 DTEND:20270401T180000Z
 SUMMARY:OSPO All-Campus Virtual Meetup: April
