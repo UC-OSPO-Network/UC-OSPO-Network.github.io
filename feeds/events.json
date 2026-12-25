@@ -895,5 +895,31 @@
     "location": null,
     "description": "The Open Source Lounge is a co-working space for working on our open source goals in a supportive, motivating environment. This is a hybrid meeting open to students, faculty, and staff. Light refreshments are served for in-person attendees.\n\nIn-person: Sara Miller McCune Arts library (Library room 1411, mountain side)\nZoom: https://ucsb.zoom.us/j/87889247304\nThursdays, 2:30-4:30pm",
     "descriptionHtml": "The Open Source Lounge is a co-working space for working on our open source goals in a supportive, motivating environment. This is a hybrid meeting open to students, faculty, and staff. Light refreshments are served for in-person attendees.<br><br>In-person: Sara Miller McCune Arts library (Library room 1411, mountain side)<br>Zoom: <a href=\"https://www.google.com/url?q=https://ucsb.zoom.us/j/87889247304&amp;sa=D&amp;source=calendar&amp;ust=1788292841470995&amp;usg=AOvVaw1ioYjTlQQbEcK9R0Yg6ydJ\" target=\"_blank\">https://ucsb.zoom.us/j/87889247304</a><br>Thursdays, 2:30-4:30pm"
+  },
+  {
+    "id": "berkeley:20270423T191500Z-341447@events.berkeley.edu",
+    "title": "Cultural Analytics Series: Talk with Mitali Banerjee",
+    "start": "2027-04-23T19:15:00.000Z",
+    "end": "2027-04-23T20:30:00.000Z",
+    "allDay": false,
+    "url": "https://www.ischool.berkeley.edu/events/cultural-analytics/2027/cultural-analytics-series-mitali-banerjee",
+    "source": "berkeley",
+    "sourceLabel": "UC Berkeley (BIDS)",
+    "location": "210 South Hall and online",
+    "description": "Mitali Banerjee is an assistant professor in the strategy & organizations department at the McGill Desautels Faculty of Management.",
+    "descriptionHtml": "<p>\n  Mitali Banerjee is an assistant professor in the strategy &amp; organizations department at the McGill Desautels Faculty of Management.\n</p>"
+  },
+  {
+    "id": "berkeley:20270423T213000Z-341448@events.berkeley.edu",
+    "title": "Discussion with Mitali Banerjee",
+    "start": "2027-04-23T21:30:00.000Z",
+    "end": "2027-04-23T23:30:00.000Z",
+    "allDay": false,
+    "url": "https://www.ischool.berkeley.edu/events/cultural-analytics/2027/discussion-mitali-banerjee",
+    "source": "berkeley",
+    "sourceLabel": "UC Berkeley (BIDS)",
+    "location": "AI Futures Lab, Downtown Berkeley",
+    "description": "An in-person, collaborative deep dive with Cultural Analytics speaker Mitali Banerjee.",
+    "descriptionHtml": "<p>\n  An in-person, collaborative deep dive with Cultural Analytics speaker Mitali Banerjee.\n</p>"
   }
 ]
