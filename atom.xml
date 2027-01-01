@@ -2,12 +2,12 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ucospo.net/</id>
     <title>UC OSPO Network</title>
-    <updated>2026-12-31T19:42:24.979Z</updated>
+    <updated>2027-01-01T06:13:04.974Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://ucospo.net/"/>
     <link rel="self" href="https://ucospo.net/atom.xml"/>
     <subtitle>News and updates from the UC Open Source Program Office Network</subtitle>
-    <rights>UC OSPO Network 2026</rights>
+    <rights>UC OSPO Network 2027</rights>
     <entry>
         <title type="html"><![CDATA[Reboot the Earth comes to UC Davis: students build open source tools for fire and farms]]></title>
         <id>https://ucospo.net/posts/davis-reboot-the-earth-2026</id>
